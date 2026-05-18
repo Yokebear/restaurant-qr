@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order Menu</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Menu</h1>
+    <p>Table <span id="table-number">?</span></p>
+  </header>
+
+  <main>
+    <section id="menu-list">Loading menu...</section>
+  </main>
+
+  <aside id="cart">
+    <h2>Your Order</h2>
+    <ul id="cart-items"></ul>
+    <p>Total: <span id="cart-total">0</span> THB</p>
+    <button id="place-order">Place Order</button>
+  </aside>
+
+  <div id="status-bar"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Admin Dashboard</h1>
+    <nav>
+      <button data-tab="orders">Orders</button>
+      <button data-tab="menu">Menu</button>
+      <button data-tab="qr">QR Codes</button>
+      <button data-tab="analytics">Analytics</button>
+      <button id="logout-btn" style="float:right">Sign out</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="tab-orders" class="tab"></section>
+    <section id="tab-menu" class="tab" hidden>
+      <div class="menu-toolbar">
+        <button id="add-item-btn" class="primary-btn">+ Add Menu Item</button>
+      </div>
+      <div id="menu-table-wrap"></div>
+    </section>
+    <section id="tab-qr" class="tab" hidden>
+      <div class="qr-toolbar">
+        <label>Customer URL base
+          <input id="qr-base" type="text" placeholder="http://localhost:5500/customer/?table=" />
+        </label>
+        <button id="qr-refresh" class="primary-btn">Regenerate</button>
+        <button id="qr-print" class="row-btn">Print all</button>
+      </div>
+      <div id="qr-grid" class="qr-grid"></div>
+    </section>
+    <section id="tab-analytics" class="tab" hidden>
+      <div id="analytics-summary"></div>
+      <div id="analytics-chart" style="width:100%;height:400px"></div>
+    </section>
+  </main>
+
+  <div id="menu-modal" class="modal" hidden>
+    <div class="modal-content">
+      <h3 id="modal-title">Add Menu Item</h3>
+      <p id="modal-error"></p>
+      <form id="menu-form">
+        <input name="id" type="hidden" />
+        <label>Name<input name="name" required /></label>
+        <label>Category
+          <select name="category_id" required></select>
+        </label>
+        <label>Price (THB)<input name="price" type="number" step="0.01" min="0" required /></label>
+        <label>Image URL<input name="image_url" type="url" placeholder="https://..." /></label>
+        <label class="checkbox-row">
+          <input name="is_available" type="checkbox" checked /> Available
+        </label>
+        <div class="modal-actions">
+          <button type="button" id="modal-cancel">Cancel</button>
+          <button type="submit" class="primary-btn">Save</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Plotly is used to render the analytics charts (Week 3 content). -->
+  <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
