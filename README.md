@@ -2,6 +2,13 @@
 
 Course project: QR-based restaurant ordering with MySQL + Flask + HTML/CSS/JS + React Native.
 
+## Authors
+
+- **Grits Promkunakorn**
+- **Phurinut Hirunsatitporn**
+
+Chulalongkorn University · 2-person course project.
+
 ## Prerequisites
 
 | Tool | Version | Notes |
