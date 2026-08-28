@@ -7,7 +7,7 @@ Course project: QR-based restaurant ordering with MySQL + Flask + HTML/CSS/JS + 
 - **Grits Promkunakorn**
 - **Phurinut Hirunsatitporn**
 
-Chulalongkorn University · 2-person course project.
+Application Development 2190512 course project.
 
 ## Prerequisites
 
